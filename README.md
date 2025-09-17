@@ -8,3 +8,6 @@ In this section, you will delve into advanced JavaScript function concepts, incl
 Develop a task manager application where users can add, remove, and mark tasks as completed. Implement features such as filtering tasks by status and applying batch operations.
 ### Concepts
 Pure functions, higher-order functions, callbacks, array methods (map, filter, reduce), function composition, currying, recursion, closures, getters, and setters 
+
+### Tools Used
+I used assistance of ChatGPT to understand better in using more function concepts and the programmig principles, such as array methods and understanding recursion.

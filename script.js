@@ -28,7 +28,9 @@ const TaskManager = (function() {
     // Reference: Unit 2 - Higher-Order Functions and Callbacks
     const addTask = (title) => {
         // Add the new task to the tasks array
+        const newTask = createTask(title);
         // TODO: Implement this function using the provided createTask function
+        tasks.push(newTask);
 
         // Call renderTasks to update the display
         renderTasks();
@@ -38,7 +40,9 @@ const TaskManager = (function() {
     // Reference: Unit 2 - Array Methods: map, filter, reduce
     const removeTask = (id) => {
         // Filter tasks array
+
         // TODO: Implement this function to filter out the task with the specified id
+        tasks = tasks.filter(task => task.id !== id);
 
         // Call renderTasks to update the display
         renderTasks();
@@ -49,8 +53,9 @@ const TaskManager = (function() {
     const markTaskAsCompleted = (id) => {
         // Map through tasks array to update the task status
         // TODO: Implement this function to update the status of the specified task to 'completed'
-        
-        
+        tasks = tasks.map(task => 
+            task.id === id ? { ...task, status: 'completed' } : task
+        );
 
         // Call renderTasks to update the display
         renderTasks();
@@ -61,6 +66,7 @@ const TaskManager = (function() {
     const filterTasks = (status) => {
         // Return filtered tasks array
         // TODO: Implement this function to return tasks based on their status
+        return tasks.filter(task => task.status === status);
 
     };
 
